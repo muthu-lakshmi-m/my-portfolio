@@ -1,0 +1,147 @@
+
+            .btn{
+                background-color: #f49004;
+            }
+            .btn:hover{
+                background-color:  #f6cc90;
+            }
+            .navbar{
+                height: 80px;
+            }
+            .header{
+                background-color: black;
+                color: white;
+            }
+            .about{
+                background-color: black;
+                color: white;
+            }
+            .button{
+                width: 250px;
+                height: 50px;
+            }
+            button:hover{
+                background-color: black;
+                color: white;
+            }
+            .skills{
+                border: 1px solid;
+                width: 300px;
+                height: 130px;
+            }
+            .skill{
+                color: #EA8F10;
+            }
+            .skills:hover{
+                background-color: #FCE3B5;
+            }
+            .bg-color 
+            {
+                background-color: #FEF6E6;
+                height: 1100px;
+            }
+            .review-img{
+                height: 60px;
+                border-radius: 50px;
+                
+            }
+            .Get-started{
+                background-color: #212722;
+                padding: 5px;
+            }
+            .Get-started_1{
+                color: white;
+                 padding-top: 80px;
+            }
+            .Get-started_2{
+                color: white;
+                 padding-top: 50px;
+            }
+            .btn_1{
+                 background-color: #EA8F10;
+                border-radius: 7px;
+
+               
+            }
+            .content-color{
+                color: white;
+
+            }
+            .content-color-1{
+                color: gray;
+            }
+            .bg-color-1{
+                background-color: #181818;
+             
+            }
+            .Get-started_3{
+                 color: white;
+             }
+            .list{
+                list-style-type: none;
+            }
+            .btn_4{
+                background-color: #EA8F10;
+            }
+            .footer {
+                background-color: black;
+                color: white;
+            }
+            .bg-color-4 {
+                background-color: #FEF6E6;
+            }
+             .header-hover:hover{
+                
+             }
+             .btn{
+                background-color: #f49004;
+            }
+            .header{
+              text-align: center;
+              background-color: black;
+              color: white;
+            }
+            .font{
+              font-family: "DM Serif Display";
+            }
+            .font-1{
+              font-family: "roboto flex";
+            }
+             .Got_Here{
+              font-family: "DM Serif Display";
+             }
+             .Got_Here_1{
+              font-family: "roboto flex";
+             }
+             .bg-color-4 {
+                background-color: #FEF6E6;
+            }
+            .review-img{
+                height: 60px;
+                border-radius: 50px;
+            }
+            .Get-started{
+              background-color: rgb(34, 34, 34);
+              color: white;
+              font-family: "DM Serif Display";
+            }
+            .review-font{
+              font-family: "roboto flex";
+            }
+            .review-font-1{
+              font-family: "DM Serif Display";
+            }
+            .footer{
+              color: WHITE;
+              background-color: black;
+            }
+            .footer-font{
+              font-family: "DM Serif Display";
+            }
+            .footer-font-1{
+              font-family: "roboto flex";
+            }
+            
+
+            
+        
